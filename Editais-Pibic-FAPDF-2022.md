@@ -27,3 +27,7 @@ Mérito científico da proposta, item 7.1.2.1:
   - B1. Adequação do plano de trabalho ao nível de iniciação científica e ao projeto de pesquisa do(a) orientador(a) (10 pontos).
   - B2. Viabilidade de execução (recursos, infraestrutura e metodologia) (10 pontos).
   - B3. Cronograma de execução (5 pontos).
+
+## Planos de trabalho ##
+
+- Matheus Rudo: [[Chuandou e frontal]]

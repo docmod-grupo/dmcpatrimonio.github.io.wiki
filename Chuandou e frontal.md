@@ -20,7 +20,7 @@ objetivos específicos:
   identificando relações predominantes de dimensionamento estrutural,
   cheios e vazios, e módulos de composição;
 - Realizar modelagens tridimensionais de configurações construtivas
-  típicas no software livre Blender, desenvolvendo controles
+  típicas, desenvolvendo controles
   paramétricos que representem as proporções estudadas;
 - Identificar padrões de juntas tradicionais nesses sistemas, com ou sem
   o uso de pregos e outros elementos metálicos, levantando na
@@ -31,13 +31,59 @@ de pesquisa do orientador...
 
 ## Viabilidade de execução
 
-Etapas da pesquisa... 
+Este plano de trabalho se divide em cinco etapas, correspondendo a cada
+um dos objetivos específicos assim como à finalização do relatório: 
 
-Recursos necessários (software e hardware, acesso à bibliografia...)
+1. Identificar e levantar documentação existente sobre as casas a serem
+   estudadas;
+2. Representar as casas por meio de desenhos técnicos e modelos
+   tridimensionais;
+3. Analisar as proporções espaciais e as regras de composição por meio
+   de explorações geométricas sobre os desenhos técnicos e da
+   manipulação dos modelos tridimensionais por meio de regras
+   paramétricas ("procedural geometry nodes") no software;
+4. Modelar e descrever juntas nos sistemas construtivos estudados.
+5. Sintetizar um paralelo entre os sistemas estruturais com alvenaria e
+   esqueleto autônomo em madeira, observando suas semelhanças e
+   diferenças.
 
-Viabilidade de execução com e sem atividades presenciais
+O trabalho se baseia numa ampla bibliografia de referência, com destaque
+para artigos recentes publicados em plataformas online nacionais e
+internacionais. As obras clássicas, por sua vez, podem ser encontradas
+no acervo da Biblioteca Central da UnB. 
+
+As análises serão desenvolvidas em softwares correntes de Arquitetura e
+modelagem, dando-se preferência a software livre como o Blender, cujas
+potencialidades de parametrização geométrica serão exploradas nesta
+pesquisa. Outros programas amplamente difundidos, livres ou comerciais,
+também podem ser empregados conforme apropriado.
+
+O regime de trabalho adotado faz com que a pesquisa possa ser
+desenvolvida com pouca necessidade de disponibilidade presencial de
+recursos, sendo estes principalmente o acervo bibliográfico da BCE.
 
 ## Cronograma de execução
 
 ## Competências e habilidades do aluno para desenvolver o plano de trabalho
+
+O aluno tem grande interesse em seguir carreira acadêmica, tendo já
+participado em um projeto de pesquisa relacionado a conservação de
+patrimônio, um projeto de extensão relacionado à habitação social, além
+de estar atualmente participando em outro projeto de pesquisa
+relacionado à área de projeto de arquitetura. Neste sentido, tem buscado
+melhorar e aprofundar seus conhecimentos nesta área sendo monitor da
+disciplina de projeto 3 - habitação e na matéria desenho técnico. Além
+disso o aluno tendo participado de eventos acadêmicos como organizador,
+como VI ENANPARQ e a Semana Internacional de Astronomia e Astronáutica -
+MCTI. Outra habilidade relevante é a sua experiência no trabalho com os
+softwares de arquitetura e projeto, editores de texto e imagem que serão
+necessários para a execução deste projeto de pesquisa, da mesma forma
+possui diversos cursos na área. Ademais o aluno possui graduação prévia
+incompleta em engenharia ambiental, também pela Universidade de
+Brasília. O aluno possui grandes interesses em arquitetura do extremo
+leste asiático (que foram aprofundado na matéria de teoria e história da
+arte 3 com o professor Pedro Paulo Palazzo), modelagem tridimensional e
+visualização arquitetônica, que serão importante para a realização do
+projeto. Outrossim o aluno possui alto índice de rendimento acadêmico
+além de grande interesse na área de pesquisa.
 

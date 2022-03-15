@@ -1,4 +1,4 @@
-# Chuandou e frontal
+# Chuandou e frontal, paralelos entre construções vernáculas da Ásia e do Brasil
 
 ## Objetivos, problema e justificativa
 
@@ -26,8 +26,24 @@ objetivos específicos:
   o uso de pregos e outros elementos metálicos, levantando na
   bibliografia existente o desempenho de tais juntas no longo prazo.
 
-Justificativa de adequação ao nível de iniciação científica e ao projeto
-de pesquisa do orientador...
+O plano de trabalho envolve a aplicação de competências técnicas e
+conhecimentos históricos adquiridos pelo aluno na primeira metade do
+curso de Arquitetura e Urbanismo. O escopo das atividades a serem
+desenvolvidas está dimensionado para ocupar um máximo de 10 horas de
+trabalho semanais, compatível com as demais atividades acadêmicas do
+aluno.
+
+Este trabalho está associado ao projeto de pesquisa “Resiliência urbana:
+estratégias adaptativas na construção tradicional” que versa sobre a
+produção vernácula de meados do século XVIII até a primeira metade do
+século XX. O projeto realiza a documentação e interpretação de práticas
+construtivas tradicionais que possam contribuir com uma cultura edilícia
+mais sustentável nos âmbitos ambiental e sociocultural. O presente plano
+de trabalho busca, desta feita, evidenciar algumas práticas
+desenvolvidas independentemente em diferentes regiões do mundo, mas com
+afinidades tecnológicas. Além disso, esses sistemas construtivos
+representam a emancipação técnica, econômica e cultural de comunidades
+locais históricas na produção e manutenção do seu ambiente construído.
 
 ## Viabilidade de execução
 
